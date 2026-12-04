@@ -1,6 +1,12 @@
 /* =============================== */
 /* Global Settings */
 /* =============================== */
+:root{
+
+    --site-font: Consolas, monospace;
+
+}
+
 
 *{
 
@@ -14,7 +20,8 @@
 
 body{
 
-    font-family:Arial, Helvetica, sans-serif;
+    font-family:var(--site-font),"Cascadia Code",
+    "Courier New";
 
     color:#222;
 
@@ -23,6 +30,12 @@ body{
     padding-top:70px;
 
     line-height:1.6;
+
+       min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
 
 }
 
@@ -287,7 +300,7 @@ body{
 
 footer{
 
-    margin-top:80px;
+    margin-top:auto;
 
     background:#181818;
 
@@ -298,6 +311,388 @@ footer{
     padding:15px;
 
 }
+
+/* =============================== */
+/* Showcase */
+/* =============================== */
+
+.showcase{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:40px auto;
+
+}
+
+.showcase h1{
+
+    text-align:center;
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.showcase-intro{
+
+    text-align:center;
+
+    max-width:700px;
+
+    margin:0 auto 50px;
+
+    font-size:18px;
+
+}
+
+
+
+/* Grid */
+
+.card-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+
+    gap:35px;
+
+}
+
+
+
+/* Card */
+
+.showcase-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    text-decoration:none;
+
+    color:#222;
+
+    background:white;
+
+    border:1px solid #bbb;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    transition:.25s;
+
+}
+
+
+
+.showcase-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
+
+}
+
+
+
+/* Title */
+
+.card-title{
+
+    background:#181818;
+
+    color:white;
+
+    text-align:center;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    padding:18px;
+
+}
+
+
+
+/* Image Container */
+
+.card-image{
+
+    width:100%;
+
+    aspect-ratio:1 / 1;
+
+    overflow:hidden;
+
+    background:#f2f2f2;
+
+}
+
+
+
+.card-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+
+
+/* Description */
+
+.card-description{
+
+    padding:20px;
+
+    font-size:17px;
+
+    line-height:1.6;
+
+    flex-grow:1;
+
+}
+
+
+/* ================================= */
+/* Project Pages */
+/* ================================= */
+
+.project-header{
+
+    width:80%;
+    max-width:1000px;
+
+    margin:40px auto;
+
+    text-align:center;
+
+}
+
+.project-header h1{
+
+    font-size:36px;
+
+    margin-bottom:20px;
+
+}
+
+.project-header p{
+
+    font-size:20px;
+
+}
+
+
+
+/* Shared Section */
+
+.project-section{
+
+    width:80%;
+    max-width:1000px;
+
+    margin:50px auto;
+
+}
+
+.project-section h2{
+
+    margin-bottom:20px;
+
+    border-bottom:2px solid #ddd;
+
+    padding-bottom:8px;
+
+}
+
+
+
+/* Downloads */
+
+.download-card{
+
+    border:1px solid #bbb;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+}
+
+.download-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+.download-item:last-child{
+
+    border-bottom:none;
+
+}
+
+
+
+/* Features */
+
+.feature-list{
+
+    padding-left:25px;
+
+}
+
+.feature-list li{
+
+    margin-bottom:10px;
+
+}
+
+
+
+/* Engineering */
+
+.decision-card{
+
+    background:#f5f5f5;
+
+    border-radius:8px;
+
+    padding:20px;
+
+}
+
+/* Main Development Log */
+
+.log-section{
+
+    border:1px solid #bbb;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    background:#fafafa;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.log-section > summary{
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    list-style:none;
+
+}
+
+.log-section > summary::-webkit-details-marker{
+
+    display:none;
+
+}
+
+.log-section > summary::before{
+
+    content:"▶ ";
+
+}
+
+.log-section[open] > summary::before{
+
+    content:"▼ ";
+
+}
+
+/* Development Log */
+
+.log-entry{
+
+    border:1px solid #bbb;
+
+    border-radius:8px;
+
+    margin-bottom:15px;
+
+    padding:15px;
+
+}
+
+.log-entry summary{
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    font-size:18px;
+
+}
+
+.log-entry p{
+
+    margin-top:15px;
+
+}
+
+/* ================================= */
+/* Project Summary, part of project page */
+/* ================================= */
+
+.project-summary{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:35px;
+
+    margin-top:30px;
+
+}
+
+.project-summary img{
+
+    width:100%;
+
+    max-width:300px;      /* Cap logo size */
+
+    height:auto;
+
+    flex-shrink:0;
+
+}
+
+.project-summary p{
+
+    font-size:20px;
+
+    line-height:1.6;
+
+}
+
 
 /* =============================== */
 /* Mobile */
@@ -411,9 +806,9 @@ footer{
 }
 
 
-    /* Featured project mobile */
+    /* Featured project mobile, home page* */
 
-    .project-card{
+ .project-card{
 
         flex-direction:column;
 
@@ -429,5 +824,21 @@ footer{
         max-width:500px;
 
     }
+
+    /* For project pages, make the summary stack vertically on mobile */
+
+    .project-summary{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.project-summary img{
+
+    max-width:250px;
+
+}
 
 }
